@@ -1,6 +1,6 @@
 # ByeTale · Bug report index
 
-_Sincronizado automáticamente: `2026-12-06T07:21:12.238531+00:00` · 1 reportes · 0 incidentes correlacionados · 1 fingerprints._
+_Sincronizado automáticamente: `2026-12-06T16:28:11.875913+00:00` · 1 reportes · 0 incidentes correlacionados · 1 fingerprints._
 
 ## Incidentes correlacionados
 
